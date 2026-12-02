@@ -1,6 +1,6 @@
 # One template, many languages
 
-Texts come from the template’s dictionary through `t()`, and the request’s `locale` picks the language and the number and date formats. The German render says “Auftragsbestätigung” and “113,50 €”, the English one “Order confirmation” and “€113.50”, from the same data.
+Texts come from the template’s dictionary through `t()`, and the request’s `locale` picks the language and the number and date formats. The German render says “Auftragsbestätigung” and `113,50 €`, the English one “Order confirmation” and `€113.50`, from the same data.
 
 ![One template, many languages, as rendered](preview-de.webp)
 
